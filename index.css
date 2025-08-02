@@ -1,0 +1,678 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-image: url(hero\ img.jpg);
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    flex-direction: column;
+    justify-content: center; /* توسيط عمودي */
+    align-items: center; /* توسيط أفقي */
+    text-align: center
+}
+.header{
+float: left;
+    font-size: 30px;
+    color: brown;
+    margin: 20px 100px;
+}
+nav{
+    background-color: rgb(0, 0, 0 ,0.8);
+    overflow: auto;
+    height: 100vh;
+}
+nav ul{
+    float: right;
+    list-style: none;
+    position: fixed;
+   margin-left: 650px;
+
+}
+
+nav  li{
+ 
+    float: left;
+    font-size: large;
+    margin: 20px;
+}
+.clear{
+    clear: both;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 0;
+    transition: color 0.3s;
+    float: right;
+}
+nav ul li a:hover{color: red;}
+
+.content{
+    position: absolute;
+    top: 50%;
+    left: 45%;
+    color: white;
+}
+.content h3{
+    font-size: 24px;
+    margin: 0;
+ padding: 10px;
+}
+.content h1{
+    margin-top: 10px;
+    font-weight: bold;
+    font-size:50px;
+    color: brown;
+    margin:10px 0;
+}
+
+.content p{
+    font-size: 20px;
+ margin-top: 10px;
+ padding: 10px;
+}
+.About img{
+    float: left;
+    margin-right: 200PX;
+}
+.About-text{
+    float: left;
+   display: inline;
+ 
+}
+
+
+
+.profile-container {
+    margin-top:200px;
+   padding: 50px;
+    margin-left: 15%;
+    width: 80%;
+    border-radius: 2px solid;
+    font-size: large;
+  
+    overflow: hidden; /* لحل مشاكل الـ float */
+}
+.profile-container p{
+    padding: 20px;
+}
+
+/* تنسيق الصورة */
+.profile-image {
+    width: 30%;
+    float: left;
+    position: relative;
+    margin-right: 20px;
+}
+
+.profile-image img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* الخلفية الشفافة */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* شفافية للخلفية */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* أيقونات السوشيال ميديا */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons i {
+    color: white;
+    font-size: 24px;
+}
+
+/* إظهار الخلفية عند تمرير الماوس */
+.profile-image:hover .overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* تنسيق النصوص */
+.profile-info {
+  
+    width: 65%;
+    float: left;
+}
+.profile-info h2{
+    margin-top: 30px;
+}
+span{
+    color: #c00;
+}
+
+.profile-buttons button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.profile-buttons button i {
+    margin-left: 5px;
+}
+
+
+.details {
+    overflow: hidden;
+}
+
+.left {
+    float: left;
+    width: 50%;
+}
+
+.right {
+    float: left;
+    width: 50%;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.profile-buttons {
+    margin-top: 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-right: 10px;
+    background-color: #e91e63;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #d81b60;
+}
+.clear{
+    clear: both;
+}
+
+.parent {
+    text-align: center;
+    width: 100%;
+    height: 80vh;
+    padding: 80px 150px;
+    font-family: Arial, sans-serif;
+    background-color: rgb(241, 241, 241);
+  
+}
+
+.parent h1{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+   padding-top: 80px;
+}
+
+/* الخط السفلي تحت العنوان */
+.underline {
+    width: 80px;
+    height: 3px;
+    background-color: red;
+    margin: 5px auto 30px;
+}
+
+/* تنسيق الخدمات */
+.services {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service {
+    width: 22%;
+    text-align: center;
+}
+
+.service i {
+    font-size: 30px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.service h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.service p {
+    font-size: 14px;
+    color: #555;
+}     
+
+/* عنوان القسم */
+h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    margin-top: 90px;
+    text-align: center;
+}
+
+/* ضبط شريط الفلترة ليكون في المنتصف */
+.filter-menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* تباعد بين العناصر */
+    margin-bottom: 20px;
+}
+
+/* تنسيق الروابط */
+.filter-menu a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #555;
+    padding: 5px 10px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* تمييز العنصر المحدد */
+.filter-menu .selected {
+    color: red;
+    border-bottom: 2px solid red;
+}
+
+/* تأثير عند تمرير الماوس */
+.filter-menu a:hover {
+    color: red;
+    border-bottom: 2px solid red;
+}
+/* الشبكة التي تحتوي على الصور */
+.projects-gallery {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* عنصر الصورة */
+.project-box {
+    position: relative;
+    width: 30%;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.project-box img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* التأثير عند تمرير الماوس */
+.project-box .hover-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.project-box:hover img {
+    transform: scale(1.1);
+}
+
+.project-box:hover .hover-effect {
+    opacity: 1;
+}
+
+/* جعل التصميم متجاوبًا */
+@media (max-width: 768px) {
+    .project-box {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-box {
+        width: 100%;
+    }
+}
+/* تنسيق القسم بالكامل */
+.stats-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: #f8f8f8;
+    padding: 40px 10px;
+    margin-top: 60px;
+}
+
+.stat-box {
+    width: 20%;
+    padding: 20px;
+    margin-top: 20px; /* مسافة من الأعلى */
+    background-color: rgba(154, 171, 202, 0.1); /* لون خلفية خفيف للصندوق */
+    border-radius: 10px; /* جعل الزوايا مستديرة */
+    padding: 30px 15px;
+}
+
+
+.stat-box .icon {
+    font-size: 30px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* الأرقام */
+.stat-box h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/* النصوص أسفل الأرقام */
+.stat-box p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* جعل التصميم متجاوبًا */
+@media (max-width: 768px) {
+    .stats-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .stat-box {
+        width: 80%;
+    }
+}
+/* تنسيق عام للقسم */
+.testimonial-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* عنوان القسم */
+.section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 2px;
+    background: red;
+    margin: 10px auto 0;
+}
+
+/* صندوق التقييم */
+.testimonial-box {
+    width: 50%;
+    margin: auto;
+    background: #f8f8f8;
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* التصميم المائل في الزاوية */
+.testimonial-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 80px;
+    background: red;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+/* تنسيق الصورة والمعلومات */
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.client-img {
+    width:80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 3px solid white;
+    background: white;
+}
+
+.client-info h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.client-info p {
+    margin: 0;
+    font-size: 14px;
+    color: #777;
+}
+
+/* تنسيق النص */
+.testimonial-text {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* تنسيق النجوم */
+.stars {
+    color: gold;
+    font-size: 18px;
+}
+
+/* جعل التصميم متجاوبًا */
+@media (max-width: 768px) {
+    .testimonial-box {
+        width: 90%;
+    }
+}
+/* تنسيق القسم */
+.blog-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* عنوان القسم */
+.section-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c00;
+    margin: 10px auto 0;
+}
+
+
+.blog-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* تنسيق كل مقالة */
+.blog-post {
+    width: 30%;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* الصور والفيديو */
+.blog-post img,
+.blog-post iframe {
+    width: 100%;
+    height: 200px;
+    display: block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* تنسيق المحتوى */
+.blog-content {
+    padding: 20px;
+    text-align: left;
+}
+
+.blog-date {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.blog-content p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+.blog-post a{
+    text-decoration: none;
+}
+.blog-post a:hover {
+    color: red;
+    border-bottom: 2px solid red;}
+/* تنسيق زر Read More*/
+
+.contact-container {
+    background: white;
+    padding: 30px;
+    width: 50%;
+    min-width: 400px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-left: 25%;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.underline {
+    width: 50px;
+    height: 3px;
+    background-color: #d12d48;
+    margin: 0 auto 20px auto;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+.input-group input {
+    width: 48%;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+button {
+    background-color: #d12d48;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #b81f39;
+}
+.footer {
+    background-color: #2c2f3f; /* لون الخلفية */
+    color: white; /* لون النص */
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.social-icons i{
+    color: white; /* لون الأيقونات */
+    margin: 0 10px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+.social-icons i:hover{
+    color: red;
+}
+.brand {
+    color: #ff4081; /* لون مختلف لكلمة Theme-fair */
+    font-weight: bold;
+}
